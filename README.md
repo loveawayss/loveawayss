@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Natas&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Windows%20Apps%20%7C%20Just&descAlignY=60&descSize=16&descColor=a78bfa"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Natas&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Deus%2C%20Familia%20e%20Patria.&descAlignY=60&descSize=16&descColor=a78bfa"/>
 
 </div>
 
