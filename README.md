@@ -6,8 +6,6 @@
 
 ### Nathan Reis
 
-Criando aplicativos e utilitários para Windows na **Just**.
-
 - **Releases oficiais:** [JustReleases](https://github.com/loveawayss/JustReleases)
 - **Instagram:** [@nathanre1ss](https://instagram.com/nathanre1ss)
 
